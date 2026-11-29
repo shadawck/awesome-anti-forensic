@@ -152,7 +152,6 @@ on the DMCrypt kernel module.
 - [ChessSteg](https://github.com/jes/chess-steg) : Steganography in chess games.
 - [Cloakify](https://github.com/TryCatchHCF/Cloakify) : Transforms any filetype into a list of harmless-looking strings. This lets you hide the file in plain sight, and transfer the file without triggering alerts.
 - [Jsteg](https://github.com/lukechampine/jsteg) : jsteg is a package for hiding data inside jpeg files.
-- [Kage](https://gitlab.com/YKupriyanov/Kage) : Deniable zero-trace encrypted vault and polyglot steganography utility for macOS that embeds dual-password AES-256-GCM vaults inside playable MP4 videos and valid PNG images with a hardware USB kill-switch.
 - [Mp3nema](https://github.com/enferex/mp3nema) : A tool aimed at analyzing and capturing data that is hidden between frames in an MP3 file or stream, otherwise noted as "out of band" data.
 - [PacketWhisper](https://github.com/TryCatchHCF/PacketWhisper) : Stealthily exfiltrate data and defeat attribution using DNS queries and text-based steganography.
 - [steg86](https://github.com/woodruffw/steg86) : Format-agnostic steganographic tool for x86 and AMD64 binaries. You can use it to hide information in compiled programs, regardless of executable format (PE, ELF, Mach-O, raw, &c).
@@ -193,7 +192,7 @@ on the DMCrypt kernel module.
 ### Android App
 
 - [Lockup](https://github.com/levlesec/lockup) : A proof-of-concept Android application to detect and defeat some of the Cellebrite UFED forensic toolkit extraction techniques.
-- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) : Zero-identity ephemeral peer-to-peer messenger disguised as a working scientific calculator with duress PIN, mlock-pinned RAM storage, and 3-hop 4096-byte onion routing.
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) : Zero-storage RAM-only messenger for Android (`4 KB mlock`, `PR_SET_DUMPABLE 0`, `MADV_DONTDUMP`) with a built-in C++ OpenGL RAM keyboard, 20-second message burn + DHT overwrite, 60-second Ed25519 room teleportation, and 0.1ms accelerometer snatch wipe.
 - [Ripple](https://github.com/guardianproject/ripple) : A "panic button" app for triggering a "ripple effect" across apps that are set up to respond to panic events.
 
 ## Contributing
