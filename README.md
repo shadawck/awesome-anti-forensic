@@ -192,6 +192,7 @@ on the DMCrypt kernel module.
 ### Android App
 
 - [Lockup](https://github.com/levlesec/lockup) : A proof-of-concept Android application to detect and defeat some of the Cellebrite UFED forensic toolkit extraction techniques.
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) : Zero-storage RAM-only messenger for Android (`4 KB mlock`, `PR_SET_DUMPABLE 0`, `MADV_DONTDUMP`) with a built-in C++ OpenGL RAM keyboard, 20-second message burn + DHT overwrite, 60-second Ed25519 room teleportation, and 0.1ms accelerometer snatch wipe.
 - [Ripple](https://github.com/guardianproject/ripple) : A "panic button" app for triggering a "ripple effect" across apps that are set up to respond to panic events.
 
 ## Contributing
